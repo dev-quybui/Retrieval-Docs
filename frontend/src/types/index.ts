@@ -49,5 +49,4 @@ export interface HealthResponse {
   version: string;
   documents: number;
   chunks: number;
-  llm_provider: string;
 }
