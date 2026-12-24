@@ -52,7 +52,7 @@ export function MessageBubble({ message, isStreaming = false }: MessageBubblePro
           {isUser ? (
             <p className="whitespace-pre-wrap">{message.content}</p>
           ) : message.content ? (
-            <div className="prose prose-sm max-w-none dark:prose-invert prose-p:my-1.5 prose-pre:my-2 prose-pre:bg-slate-900 prose-pre:text-slate-100">
+            <div className="prose prose-sm max-w-none dark:prose-invert prose-p:my-1.5 prose-pre:my-2 prose-pre:bg-slate-900 prose-pre:text-slate-100 prose-headings:font-bold prose-headings:uppercase prose-headings:tracking-wide">
               <ReactMarkdown
                 remarkPlugins={[remarkGfm]}
                 components={{
