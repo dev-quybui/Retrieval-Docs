@@ -64,9 +64,9 @@ export function ChatApp() {
           </Button>
 
           <div className="min-w-0">
-            <h1 className="truncate text-sm font-semibold">Trợ lý tài liệu</h1>
+            <h1 className="truncate text-sm font-semibold">Assistant</h1>
             <p className="truncate text-[11px] text-slate-400">
-              Hỏi đáp dựa trên PDF đã upload
+              QnA based on PDF files
             </p>
           </div>
 
@@ -74,7 +74,7 @@ export function ChatApp() {
             <ThemeToggle />
             <Button variant="outline" size="sm" onClick={handleNewChat}>
               <Plus className="h-3.5 w-3.5" />
-              Chat mới
+              New chat
             </Button>
           </div>
         </header>

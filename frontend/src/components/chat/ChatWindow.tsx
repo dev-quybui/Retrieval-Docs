@@ -18,8 +18,8 @@ interface ChatWindowProps {
 const SUGGESTIONS = [
   "Công thức tính Gross Sales là gì?",
   "Sales by Store được định nghĩa như thế nào?",
-  "Những trường dữ liệu nào được dùng cho Sales by Brand?",
-  "Giải thích điều kiện tính toán của Gross Sales Target.",
+  // "Những trường dữ liệu nào được dùng cho Sales by Brand?",
+  // "Giải thích điều kiện tính toán của Gross Sales Target.",
 ];
 
 export function ChatWindow({ sessionId, onSessionCreated }: ChatWindowProps) {

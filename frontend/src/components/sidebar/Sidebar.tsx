@@ -46,7 +46,7 @@ export function Sidebar({
           </div>
           <div className="min-w-0 flex-1">
             <p className="truncate text-sm font-semibold">Private-Retrieval-Docs</p>
-            <p className="truncate text-[11px] text-slate-400">RAG nội bộ không embedding AI</p>
+            <p className="truncate text-[11px] text-slate-400">Private RAG</p>
           </div>
           <Button variant="ghost" size="icon" onClick={onClose} className="lg:hidden">
             <X className="h-4 w-4" />
